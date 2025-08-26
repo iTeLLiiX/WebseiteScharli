@@ -1,0 +1,17 @@
+# Git-Befehle für neues Repository
+# Führe diese Befehle in PowerShell aus:
+
+# 1. Remote-URL ändern
+git remote set-url origin https://github.com/iTeLLiiX/Scharli-Transport-Website.git
+
+# 2. Alle Dateien hinzufügen
+git add -A
+
+# 3. Commit erstellen
+git commit -m "INITIAL: Vollständige Thomas Scharli Transport Website"
+
+# 4. Zum neuen Repository pushen
+git push -u origin main
+
+# 5. Status überprüfen
+git status
